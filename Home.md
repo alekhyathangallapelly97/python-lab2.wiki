@@ -153,3 +153,8 @@ Task 4 and Task 5 results.
 
 
 ![](https://github.com/alekhyathangallapelly97/python-lab2/blob/master/Screenshot/7_output2.JPG)
+
+
+### conclusion
+
+We learned how to apply deep learning concepts and algorithms to draw beautiful insights from data and predict the output. By performing all the tasks we got hands on experience on Python and deep learning concepts.
